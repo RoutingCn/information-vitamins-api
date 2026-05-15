@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>信息维生素 Information Vitamins</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Information Vitamins</p>
+        <h1>信息维生素</h1>
+        <p class="subtitle">每天补充一点高质量信息判断力</p>
+      </div>
+      <button class="icon-button" aria-label="搜索"><span>⌕</span></button>
+    </section>
+
+    <section class="module-grid" aria-label="核心功能">
+      <button class="module-card green" data-module="deep-report"><div class="module-icon">📰</div><h2>深度报道</h2><p>把复杂事件讲清楚</p></button>
+      <button class="module-card blue" data-module="fact-check"><div class="module-icon">🛡️</div><h2>消息辨真伪</h2><p>溯源、比对、判断可信度</p></button>
+      <button class="module-card amber" data-module="decision"><div class="module-icon">💬</div><h2>遇事不决问我</h2><p>拆解选择，权衡利弊</p></button>
+    </section>
+
+    <section class="answer-section" id="answerSection" hidden>
+      <div class="section-head"><div><p class="section-kicker">AI Response</p><h2 id="answerTitle">分析结果</h2></div><button class="text-button" id="clearAnswer">清空</button></div>
+      <article class="answer-card" id="answerCard"></article>
+    </section>
+
+    <section class="feed-section">
+      <div class="section-head"><div><p class="section-kicker">Today</p><h2>当日全球新闻</h2></div><button class="text-button">查看更多</button></div>
+      <div class="news-card">
+        <article class="news-row"><div class="thumb globe"></div><div class="news-copy"><h3>全球主要央行政策转向仍牵动市场预期</h3><p>财经 · 2小时前</p></div><span class="status-dot"></span></article>
+        <article class="news-row"><div class="thumb geopolitics"></div><div class="news-copy"><h3>欧洲安全议题与贸易政策持续成为焦点</h3><p>国际 · 3小时前</p></div><span class="status-dot"></span></article>
+        <article class="news-row"><div class="thumb tech"></div><div class="news-copy"><h3>AI 算力、芯片与数据治理进入新一轮竞争</h3><p>科技 · 5小时前</p></div><span class="status-dot"></span></article>
+      </div>
+    </section>
+
+    <section class="feed-section">
+      <div class="section-head"><div><p class="section-kicker">Creator Signals</p><h2>自媒体信息汇总</h2></div><button class="text-button">查看更多</button></div>
+      <div class="creator-card">
+        <article class="creator-row"><div class="avatar mint">质</div><div class="news-copy"><h3>为什么越来越多人开始关注「信息质量」？</h3><p>思辨笔记 · 1小时前</p></div><span class="chevron">›</span></article>
+        <article class="creator-row"><div class="avatar sky">芯</div><div class="news-copy"><h3>一图读懂：全球芯片产业格局变化</h3><p>数智洞察 · 2小时前</p></div><span class="chevron">›</span></article>
+        <article class="creator-row"><div class="avatar cream">闻</div><div class="news-copy"><h3>年轻人正在重新定义“新闻消费”</h3><p>日常研究所 · 3小时前</p></div><span class="chevron">›</span></article>
+      </div>
+    </section>
+
+    <nav class="bottom-nav" aria-label="底部导航"><button class="active">⌂<span>首页</span></button><button>◇<span>发现</span></button><button>◌<span>消息</span></button><button>◎<span>我的</span></button></nav>
+  </main>
+
+  <div class="modal" id="moduleModal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="close-button" id="closeModal">×</button>
+      <p class="modal-kicker">功能入口</p>
+      <h2 id="modalTitle">深度报道</h2>
+      <p id="modalDesc">输入你想处理的信息，结果会直接显示在本页面。</p>
+      <textarea id="userInput" placeholder="输入你想处理的信息或问题……"></textarea>
+      <button class="primary-button" id="startButton">开始分析</button>
+      <p class="tiny-note">测试版：请勿输入密码、证件号、银行卡等敏感信息。</p>
+    </div>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
